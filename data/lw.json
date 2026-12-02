@@ -298,6 +298,23 @@
    ],
    "status": "SKIP",
    "final": true
+  },
+  {
+   "day": "2026-12-02",
+   "open": 3602.0,
+   "range": 90.19999999999982,
+   "up": 3647.1,
+   "dn": 3556.9,
+   "dtrend": -1,
+   "macro": -1,
+   "allowed": [
+    -1
+   ],
+   "senin": false,
+   "sent": [
+    "plan"
+   ],
+   "status": "MENUNGGU"
   }
  ]
 }
