@@ -394,6 +394,23 @@
    "r": 1.12,
    "r_net": 0.892,
    "final": true
+  },
+  {
+   "day": "2026-12-08",
+   "open": 3780.8,
+   "range": 78.30000000000018,
+   "up": 3819.9500000000003,
+   "dn": 3741.65,
+   "dtrend": -1,
+   "macro": -2,
+   "allowed": [
+    -1
+   ],
+   "senin": false,
+   "sent": [
+    "plan"
+   ],
+   "status": "MENUNGGU"
   }
  ]
 }
