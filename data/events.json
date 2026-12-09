@@ -450,7 +450,7 @@
    "title": "FOMC Press Conference",
    "forecast": "",
    "previous": "",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3735.5,
     "m15": 1.004,
