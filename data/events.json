@@ -414,7 +414,7 @@
    "title": "FOMC Economic Projections",
    "forecast": "",
    "previous": "",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3788.5,
     "m15": -1.621,
@@ -426,7 +426,7 @@
    "title": "FOMC Statement",
    "forecast": "",
    "previous": "",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3788.5,
     "m15": -1.621,
@@ -438,7 +438,7 @@
    "title": "Federal Funds Rate",
    "forecast": "4.25%",
    "previous": "4.00%",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3788.5,
     "m15": -1.621,
