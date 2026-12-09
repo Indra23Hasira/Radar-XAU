@@ -441,6 +441,17 @@
     "open": 3788.5,
     "m15": -1.621
    }
+  },
+  {
+   "t": "2026-12-09T19:30:00+00:00",
+   "title": "FOMC Press Conference",
+   "forecast": "",
+   "previous": "",
+   "sent": false,
+   "reaction": {
+    "open": 3735.5,
+    "m15": 1.004
+   }
   }
  ]
 }
