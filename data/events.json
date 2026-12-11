@@ -446,7 +446,15 @@
     "m15": -1.621,
     "m60": 0.116,
     "m240": 1.124
-   }
+   },
+   "actual": {
+    "value": 4.25,
+    "text": "4.25%",
+    "obs": "2026-12-10",
+    "series": "DFEDTARU"
+   },
+   "surprise_dir": 0,
+   "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
   },
   {
    "t": "2026-12-09T19:30:00+00:00",
