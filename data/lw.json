@@ -476,6 +476,27 @@
    ],
    "status": "SKIP",
    "final": true
+  },
+  {
+   "day": "2026-12-14",
+   "open": 3741.6,
+   "range": 17.40000000000009,
+   "up": 3750.3,
+   "dn": 3732.8999999999996,
+   "dtrend": -1,
+   "macro": 0,
+   "allowed": [
+    -1
+   ],
+   "senin": true,
+   "sent": [
+    "plan",
+    "batal"
+   ],
+   "status": "DIBLOK",
+   "dir": 1,
+   "entry_t": "2026-12-14 00:00:00+00:00",
+   "final": true
   }
  ]
 }
