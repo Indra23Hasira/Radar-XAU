@@ -359,7 +359,7 @@
    "sl": 3713.85,
    "tp": 3635.41,
    "deadline": "2026-12-15T15:00:00+00:00",
-   "status": "OPEN",
+   "status": "SL",
    "sent_at": "2026-12-14T15:00:51.945233+00:00",
    "macro_detail": {
     "date": "2026-12-11",
@@ -374,12 +374,16 @@
    "events": [
     "Core PPI m/m Sel 15 Des 20:30 WIB (proyeksi 0.2%, sebelumnya 0.3%)",
     "PPI m/m Sel 15 Des 20:30 WIB (proyeksi -0.2%, sebelumnya 0.3%)"
-   ]
+   ],
+   "exit_t": "2026-12-15T08:00:00+00:00",
+   "exit": 3713.85,
+   "r": -1.0,
+   "r_net": -1.141
   }
  ],
- "last_bar": "2026-12-15T06:00:00+00:00",
+ "last_bar": "2026-12-15T07:00:00+00:00",
  "last_error_sent": null,
- "updated": "2026-12-15T07:45:55.671997+00:00",
+ "updated": "2026-12-15T08:00:48.318395+00:00",
  "hello_sent": true,
  "calendar_checked": "2026-12-15T06:45:50.062386+00:00",
  "weekend_reminder": "2026-12-12"
