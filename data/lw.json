@@ -511,9 +511,13 @@
    ],
    "senin": false,
    "sent": [
-    "plan"
+    "plan",
+    "batal"
    ],
-   "status": "MENUNGGU"
+   "status": "DIBLOK",
+   "dir": 1,
+   "entry_t": "2026-12-15 13:15:00+00:00",
+   "final": true
   }
  ]
 }
