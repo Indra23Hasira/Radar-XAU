@@ -558,24 +558,40 @@
    "title": "Core PPI m/m",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3713.2,
     "m15": -0.498,
     "m60": -0.649
-   }
+   },
+   "actual": {
+    "value": 0.4,
+    "text": "0.4%",
+    "obs": "2026-11-01",
+    "series": "PPIFES"
+   },
+   "surprise_dir": -1,
+   "surprise_text": "lebih panas/kuat dari proyeksi → biasanya dolar & yield naik, condong NEGATIF untuk emas"
   },
   {
    "t": "2026-12-15T13:30:00+00:00",
    "title": "PPI m/m",
    "forecast": "-0.1%",
    "previous": "0.3%",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3713.2,
     "m15": -0.498,
     "m60": -0.649
-   }
+   },
+   "actual": {
+    "value": -0.1,
+    "text": "-0.1%",
+    "obs": "2026-11-01",
+    "series": "PPIFIS"
+   },
+   "surprise_dir": 0,
+   "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
   }
  ]
 }
