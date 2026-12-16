@@ -610,7 +610,8 @@
    "reaction": {
     "open": 3647.2,
     "m15": -0.148,
-    "m60": 0.052
+    "m60": 0.052,
+    "m240": -0.504
    },
    "surprise_dir": -1,
    "surprise_text": "lebih panas/kuat dari proyeksi → biasanya dolar & yield naik, condong NEGATIF untuk emas"
@@ -630,7 +631,8 @@
    "reaction": {
     "open": 3647.2,
     "m15": -0.148,
-    "m60": 0.052
+    "m60": 0.052,
+    "m240": -0.504
    },
    "surprise_dir": 0,
    "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
