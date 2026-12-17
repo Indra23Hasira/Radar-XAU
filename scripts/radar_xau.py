@@ -28,14 +28,21 @@ HARI = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
 BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
 
 # ------------------------------------------------------------------ util
+OKX_DIRECT = "https://www.okx.com/api/v5/market/"
+OKX_WORKER = "https://radar-xau-cron.indraanggriawan17.workers.dev/okx/api/v5/market/"   # cadangan kalau OKX menolak IP runner (403)
+
 def http_json(url, tries=4):
     last = None
-    for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            return json.load(urllib.request.urlopen(req, timeout=30))
-        except Exception as e:
-            last = e; time.sleep(2 * (i + 1))
+    urls = [url] + ([url.replace(OKX_DIRECT, OKX_WORKER)] if url.startswith(OKX_DIRECT) else [])
+    for u in urls:
+        for i in range(tries if u == url else 3):
+            try:
+                req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+                return json.load(urllib.request.urlopen(req, timeout=30))
+            except Exception as e:
+                last = e
+                if u.startswith(OKX_DIRECT) and "403" in str(e): break   # 403 = IP diblok, langsung ke cadangan
+                time.sleep(2 * (i + 1))
     raise RuntimeError(f"gagal ambil {url.split('?')[0]}: {last}")
 
 def http_text(url, tries=4):
