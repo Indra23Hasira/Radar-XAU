@@ -403,7 +403,7 @@
    "sl": 3701.41,
    "tp": 3615.89,
    "deadline": "2026-12-17T09:00:00+00:00",
-   "status": "OPEN",
+   "status": "WAKTU",
    "sent_at": "2026-12-16T09:00:51.365336+00:00",
    "macro_detail": {
     "date": "2026-12-14",
@@ -418,12 +418,16 @@
    "events": [
     "Core Retail Sales m/m Rab 16 Des 20:30 WIB (proyeksi -0.1%, sebelumnya 0.6%)",
     "Retail Sales m/m Rab 16 Des 20:30 WIB (proyeksi 0.0%, sebelumnya 0.2%)"
-   ]
+   ],
+   "exit_t": "2026-12-17T09:00:00+00:00",
+   "exit": 3682.8,
+   "r": -0.347,
+   "r_net": -0.476
   }
  ],
- "last_bar": "2026-12-17T07:00:00+00:00",
+ "last_bar": "2026-12-17T08:00:00+00:00",
  "last_error_sent": "2026-12-16T23:31:24.173762+00:00",
- "updated": "2026-12-17T08:45:52.662385+00:00",
+ "updated": "2026-12-17T09:00:48.112914+00:00",
  "hello_sent": true,
  "calendar_checked": "2026-12-17T08:15:47.826905+00:00",
  "weekend_reminder": "2026-12-12"
