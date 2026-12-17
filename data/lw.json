@@ -545,6 +545,23 @@
    "r": -0.023,
    "r_net": -0.127,
    "final": true
+  },
+  {
+   "day": "2026-12-17",
+   "open": 3665.7,
+   "range": 91.09999999999991,
+   "up": 3711.25,
+   "dn": 3620.1499999999996,
+   "dtrend": -1,
+   "macro": 0,
+   "allowed": [
+    -1
+   ],
+   "senin": false,
+   "sent": [
+    "plan"
+   ],
+   "status": "MENUNGGU"
   }
  ]
 }
