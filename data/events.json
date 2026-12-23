@@ -636,6 +636,36 @@
    },
    "surprise_dir": 0,
    "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
+  },
+  {
+   "t": "2026-12-23T13:30:00+00:00",
+   "title": "Core PCE Price Index m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "sent": false,
+   "actual": {
+    "value": 0.2,
+    "text": "0.2%",
+    "obs": "2026-11-01",
+    "series": "PCEPILFE"
+   },
+   "reaction": {
+    "open": 3610.0,
+    "m15": -0.44
+   },
+   "surprise_dir": 0,
+   "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
+  },
+  {
+   "t": "2026-12-23T13:30:00+00:00",
+   "title": "Final GDP q/q",
+   "forecast": "4.3%",
+   "previous": "4.3%",
+   "sent": false,
+   "reaction": {
+    "open": 3610.0,
+    "m15": -0.44
+   }
   }
  ]
 }
