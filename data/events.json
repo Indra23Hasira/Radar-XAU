@@ -652,7 +652,8 @@
    "reaction": {
     "open": 3610.0,
     "m15": -0.44,
-    "m60": -0.684
+    "m60": -0.684,
+    "m240": 0.008
    },
    "surprise_dir": 0,
    "surprise_text": "sesuai proyeksi → reaksi biasanya kecil"
@@ -666,7 +667,8 @@
    "reaction": {
     "open": 3610.0,
     "m15": -0.44,
-    "m60": -0.684
+    "m60": -0.684,
+    "m240": 0.008
    }
   }
  ]

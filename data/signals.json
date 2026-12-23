@@ -570,7 +570,7 @@
    "sl": 3611.91,
    "tp": 3534.17,
    "deadline": "2026-12-24T14:00:00+00:00",
-   "status": "OPEN",
+   "status": "SL",
    "sent_at": "2026-12-23T14:00:52.675714+00:00",
    "macro_detail": {
     "date": "2026-12-21",
@@ -585,12 +585,16 @@
    "events": [
     "Core PCE Price Index m/m Rab 23 Des 20:30 WIB (proyeksi 0.2%, sebelumnya 0.3%)",
     "Final GDP q/q Rab 23 Des 20:30 WIB (proyeksi 4.3%, sebelumnya 4.3%)"
-   ]
+   ],
+   "exit_t": "2026-12-23T17:30:00+00:00",
+   "exit": 3611.91,
+   "r": -1.0,
+   "r_net": -1.138
   }
  ],
  "last_bar": "2026-12-23T16:00:00+00:00",
  "last_error_sent": "2026-12-16T23:31:24.173762+00:00",
- "updated": "2026-12-23T17:16:12.924223+00:00",
+ "updated": "2026-12-23T17:30:51.484519+00:00",
  "hello_sent": true,
  "calendar_checked": "2026-12-23T14:30:54.847077+00:00",
  "weekend_reminder": "2026-12-19"
