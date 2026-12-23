@@ -656,12 +656,18 @@
    "senin": false,
    "sent": [
     "plan",
-    "entry"
+    "entry",
+    "hasil"
    ],
-   "status": "AKTIF",
+   "status": "SL",
    "dir": -1,
    "entry": 3582.8500000000004,
-   "entry_t": "2026-12-23 14:00:00+00:00"
+   "entry_t": "2026-12-23 14:00:00+00:00",
+   "exit": 3612.8,
+   "exit_t": "2026-12-23 17:45:00+00:00",
+   "r": -1.0,
+   "r_net": -1.12,
+   "final": true
   }
  ]
 }
