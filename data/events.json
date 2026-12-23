@@ -642,7 +642,7 @@
    "title": "Core PCE Price Index m/m",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "sent": false,
+   "sent": true,
    "actual": {
     "value": 0.2,
     "text": "0.2%",
@@ -662,7 +662,7 @@
    "title": "Final GDP q/q",
    "forecast": "4.3%",
    "previous": "4.3%",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3610.0,
     "m15": -0.44,
