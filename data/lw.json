@@ -742,9 +742,13 @@
    ],
    "senin": false,
    "sent": [
-    "plan"
+    "plan",
+    "entry"
    ],
-   "status": "MENUNGGU"
+   "status": "AKTIF",
+   "dir": -1,
+   "entry": 3578.5,
+   "entry_t": "2026-12-29 15:15:00+00:00"
   }
  ]
 }
