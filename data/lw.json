@@ -728,6 +728,23 @@
    "dir": 1,
    "entry_t": "2026-12-28 01:00:00+00:00",
    "final": true
+  },
+  {
+   "day": "2026-12-29",
+   "open": 3609.3,
+   "range": 61.59999999999991,
+   "up": 3640.1000000000004,
+   "dn": 3578.5,
+   "dtrend": -1,
+   "macro": 0,
+   "allowed": [
+    -1
+   ],
+   "senin": false,
+   "sent": [
+    "plan"
+   ],
+   "status": "MENUNGGU"
   }
  ]
 }
