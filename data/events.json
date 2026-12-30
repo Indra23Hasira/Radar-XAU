@@ -676,7 +676,7 @@
    "title": "FOMC Meeting Minutes",
    "forecast": "",
    "previous": "",
-   "sent": false,
+   "sent": true,
    "reaction": {
     "open": 3532.2,
     "m15": 0.235,
