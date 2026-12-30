@@ -670,6 +670,17 @@
     "m60": -0.684,
     "m240": 0.008
    }
+  },
+  {
+   "t": "2026-12-30T19:00:00+00:00",
+   "title": "FOMC Meeting Minutes",
+   "forecast": "",
+   "previous": "",
+   "sent": false,
+   "reaction": {
+    "open": 3532.2,
+    "m15": 0.235
+   }
   }
  ]
 }
