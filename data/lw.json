@@ -773,6 +773,23 @@
    ],
    "status": "TUTUP_TANPA_SENTUHAN",
    "final": true
+  },
+  {
+   "day": "2026-12-31",
+   "open": 3528.2,
+   "range": 57.90000000000009,
+   "up": 3557.1499999999996,
+   "dn": 3499.25,
+   "dtrend": -1,
+   "macro": -1,
+   "allowed": [
+    -1
+   ],
+   "senin": false,
+   "sent": [
+    "plan"
+   ],
+   "status": "MENUNGGU"
   }
  ]
 }
